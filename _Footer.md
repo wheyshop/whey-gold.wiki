@@ -1,13 +1,19 @@
-HOTLINE : 0938 756 756
+HỆ THỐNG CỬA HÀNG BÁN LẺ CỦA WHEYSHOP
 
-UY TÍN & CHẤT LƯỢNG
-Cam kết 100% sản phẩm chính hãng, chất lượng cao.
+Số 1 Ngõ 318 La Thành Đống Đa Hà Nội
+Giờ mở cửa: 8h00 tới 20h đêm
+Hotline: 0981.335.858 hoặc 0965.335.858
 
-TƯ VẤN CHUYÊN NGHIỆP
-Bạn sẽ chọn cho mình sản phẩm phù hợp với bạn.
+ố 175 Tôn Đức Thắng Quận Lê Chân Hải Phòng
+Giờ mở cửa: 8h00 tới 20h đêm
+Hotline: 0931.335.858
 
-GIAO HÀNG & THANH TOÁN
-Giao hàng toàn quốc, thanh toán khi nhận hàng
+Số 48 An Dương Vương Thành Phố Vinh
+Giờ mở cửa: 8h00 tới 20h đêm
+Hotline: 0961.338.585
 
-GIAO HÀNG MIỄN PHÍ
-Đơn hàng 700k HCM & BD và một số tỉnh thành khác.
+521/36 Cách Mạng Tháng 8 P13 Quận 10 TP Hồ Chí Minh
+Giờ mở cửa: 8h00 tới 20h đêm
+Hotline: 0971.338.585
+
+
